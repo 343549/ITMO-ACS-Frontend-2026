@@ -2,41 +2,6 @@
   --ink: #172924;
   --surface: #f3f7f4;
   --accent: #205743;
-  --panel: #ffffff;
-  --border: #d5e0d9;
-  --muted: #4a6056;
-  --stripe: #4f906d;
-  color-scheme: light;
-}
-
-/* Тема меняется вместе с настройкой операционной системы. */
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --ink: #edf5f0;
-    --surface: #101b17;
-    --accent: #9bdfb9;
-    --panel: #1b2a23;
-    --border: #6b8978;
-    --muted: #b9ccc1;
-    --stripe: #83cba1;
-
-    /* Bootstrap использует эти значения в полях и списках. */
-    --bs-body-color: var(--ink);
-    --bs-body-bg: var(--panel);
-    --bs-border-color: var(--border);
-    --bs-secondary-color: var(--muted);
-    --bs-form-select-bg-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23edf5f0' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3E%3C/svg%3E");
-  }
-
-  .form-select {
-    background-image: var(--bs-form-select-bg-img);
-  }
-
-  .btn-outline-success {
-    --bs-btn-color: var(--accent);
-    --bs-btn-border-color: var(--accent);
-  }
 }
 
 body {
@@ -47,8 +12,8 @@ body {
 }
 
 .site-header {
-  background: var(--panel);
-  border-bottom: 1px solid var(--border);
+  background: #fff;
+  border-bottom: 1px solid #d5e0d9;
 }
 
 a {
@@ -84,14 +49,14 @@ a {
 }
 
 .panel {
-  background: var(--panel);
-  border: 1px solid var(--border);
+  background: #fff;
+  border: 1px solid #d5e0d9;
   border-radius: 1rem;
   padding: 1.5rem;
 }
 
 .workout-card {
-  border-top: 4px solid var(--stripe);
+  border-top: 4px solid #4f906d;
 }
 
 .auth {
@@ -103,5 +68,5 @@ a {
 }
 
 footer {
-  color: var(--muted);
+  color: #4a6056;
 }
